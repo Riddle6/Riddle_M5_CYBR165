@@ -1,0 +1,46 @@
+/* Importing fonts */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital@0;1&display=swap');
+
+body {
+    background: #daf9ff;
+}
+
+nav a {
+    background: #8e8e8e;
+    font-size: 1.6em;
+    font-family: "Roboto";
+    color: #2e2e2e;
+    padding: 1.5%;
+    margin: 1%;
+    text-align: center;
+    display: block;
+    text-decoration: none;
+    border-radius: 9px;
+}
+
+main p {
+    padding: 1%;
+    margin: 1%;
+    background: #a6babe;
+    border-radius: 6px;
+    font-size: 1.3em;
+    font-family: "Roboto";
+
+}
+
+footer img:hover {
+    background: gray;
+    padding: 0.4%;
+    border-radius: 10px;
+
+}
+
+footer {
+    margin: 0 auto;
+    background: #c2c2c2;
+    padding: 1%;
+    margin-top: 35%;
+    border-radius: 8px;
+    text-align: center;
+}
